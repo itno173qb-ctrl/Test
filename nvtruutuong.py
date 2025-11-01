@@ -1,5 +1,5 @@
 # quan ly nhan vien
-from abc import ABC, abstractmethod
+from abc import ABC, 
 
 class nhanVien(ABC):
     def __init__(self,ho_ten="",so_nam_cong_tac=0):
